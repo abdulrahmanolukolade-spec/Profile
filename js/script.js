@@ -206,7 +206,7 @@ document.addEventListener('DOMContentLoaded', () => {
             (entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
-                        entry.target.classnavbarList.add('visible');
+                        entry.target.classList.add('visible');
                         entry.target.style.opacity = '1';
                         entry.target.style.transform = 'translateY(0)';
 
